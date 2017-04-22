@@ -15,6 +15,8 @@ Tools
 
 
 # How-to contribute:
+Please submit this form for the credits screen if you have done anything to help: https://goo.gl/forms/QgsFWHQ6nqZ6eNzi2
+
 Try to minimize the files touched to avoid conflicts.  When making scene changes, instead of submitting the updated scene please create a Prefab with the components needed.  (scene updates will conflict - please never change main.scene)
 
 * If you are comfortable with it, a Git pull request is great.  
