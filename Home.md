@@ -1,6 +1,6 @@
 Twitch makes a game!
 
-# Worms on a tiny planet 
+# Worms on a tiny planet "Grubs"
 Theme was A Small World
 
 Ludum Dare #38.  To learn more about the jam, see https://ldjam.com/
