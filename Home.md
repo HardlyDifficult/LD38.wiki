@@ -4,6 +4,6 @@ Ludum Dare #38.  To learn more about the jam, see https://ldjam.com/
 
 We would love your help. Looking for artists, musicians, gamers, coders, etc.  
 
-Trello: https://trello.com/b/ZcA2N0S7/ld38
+Trello: https://trello.com/b/V7FMB5WM/ld38
 
 This project and all submissions are open source, licensed under MIT.  See license.txt for detail.
