@@ -1,5 +1,8 @@
 Twitch makes a game!
 
+# Worms on a tiny planet 
+Theme was A Small World
+
 Ludum Dare #38.  To learn more about the jam, see https://ldjam.com/
 
 We would love your help. Looking for artists, musicians, gamers, coders, etc.  
