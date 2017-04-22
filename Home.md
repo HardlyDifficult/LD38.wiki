@@ -18,4 +18,4 @@ Tools
 Try to minimize the files touched to avoid conflicts.  When making scene changes, instead of submitting the updated scene please create a Prefab with the components needed.  (scene updates will conflict - please never change main.scene)
 
 * If you are comfortable with it, a Git pull request is great.  
-* Otherwise, zip or Unity package is okay.  Please put everything under a single top-level directory (e.g. pizza).
+* Otherwise, zip or Unity package is okay.  Please put everything under a single top-level directory.
