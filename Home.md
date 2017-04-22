@@ -15,6 +15,7 @@ This project and all submissions are open source, licensed under MIT.  See licen
 
 Tools
 * Unity3d 5.6.0.f3 (the latest non-patch build)
+* Blender
 
 
 # How-to contribute:
