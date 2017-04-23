@@ -17,7 +17,7 @@ This project and all submissions are open source, licensed under MIT.  See licen
 Tools
 * Unity3d 5.6.0.f3 (the latest non-patch build)
 * Blender
-
+* In order to run the Unity project, you must have Blender installed and you need to open the Asset store and download Photon Networking (it's a free asset).
 
 # How-to contribute:
 Please submit this form for the credits screen if you have done anything to help: https://goo.gl/forms/QgsFWHQ6nqZ6eNzi2
