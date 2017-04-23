@@ -8,8 +8,8 @@ Ludum Dare #38.  To learn more about the jam, see https://ldjam.com/
 We would love your help. Looking for artists, musicians, gamers, coders, etc.  
 
 * Trello: https://trello.com/b/V7FMB5WM/ld38
-* Test build: http://hardlydifficult.com/LD38/LD38.zip (Windows build)
-(the web build doesn't support the shaders we are using..)
+* Test build: http://hardlydifficult.com/LD38/ (web) or http://hardlydifficult.com/LD38/LD38.zip (Windows build)
+
 
 This project and all submissions are open source, licensed under MIT.  See license.txt for detail.
 
